@@ -18,7 +18,7 @@ runbook before the alert ever fires.
 
 ## Writing
 
-**[미니데이터 — DB & AI Engineering Notes](https://jjm14ggd-max.github.io/)** · 15 posts on the failures behind the tools above:
+**[미니데이터 — DB & AI Engineering Notes](https://jjm14ggd-max.github.io/)** · 12 posts on the failures behind the tools above:
 
 - [db-doctor: a read-only health check you can run during an incident](https://jjm14ggd-max.github.io/posts/2026-12-11-db-doctor-cli/)
 - [PostgreSQL failover RTO, measured 23 times](https://jjm14ggd-max.github.io/posts/2026-12-11-pg-failover-rto/)
