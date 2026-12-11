@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="420" viewBox="0 0 1120 420" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#4a6fa5"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="420" fill="#ffffff"/>
+  <text x="30" y="40" font-size="22" font-weight="700" fill="#1f2a3a">H-ERO — DDL Pre-Validation Platform</text>
+  <text x="30" y="66" font-size="14" fill="#5a6b80">DDL 사전 검증 플랫폼 — 로컬 경량 LLM + RAG 기반 사전 검증</text>
+
+  <!-- side input: internal standards -->
+  <rect x="330" y="100" width="220" height="64" rx="8" fill="#eef3f8" stroke="#4a6fa5" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="440" y="126" font-size="14" font-weight="600" fill="#1f2a3a" text-anchor="middle">Internal Standards &amp; Cases</text>
+  <text x="440" y="148" font-size="13" fill="#5a6b80" text-anchor="middle">내부 기준 · 사례</text>
+  <line x1="440" y1="164" x2="440" y2="196" stroke="#4a6fa5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- main flow boxes -->
+  <g>
+    <rect x="30" y="200" width="220" height="100" rx="8" fill="#ffffff" stroke="#4a6fa5" stroke-width="2"/>
+    <text x="140" y="238" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">DDL Input</text>
+    <text x="140" y="262" font-size="13" fill="#5a6b80" text-anchor="middle">DDL 입력</text>
+    <text x="140" y="284" font-size="12" fill="#8a97a8" text-anchor="middle">변경 대상 DDL</text>
+  </g>
+  <line x1="250" y1="250" x2="306" y2="250" stroke="#4a6fa5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="310" y="200" width="220" height="100" rx="8" fill="#ffffff" stroke="#4a6fa5" stroke-width="2"/>
+    <text x="420" y="238" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">RAG Retrieval</text>
+    <text x="420" y="262" font-size="13" fill="#5a6b80" text-anchor="middle">RAG 검색</text>
+    <text x="420" y="284" font-size="12" fill="#8a97a8" text-anchor="middle">기준 · 사례 검색</text>
+  </g>
+  <line x1="530" y1="250" x2="586" y2="250" stroke="#4a6fa5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="590" y="200" width="220" height="100" rx="8" fill="#dcebf7" stroke="#2f5d8a" stroke-width="2"/>
+    <text x="700" y="232" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">Lightweight LLM</text>
+    <text x="700" y="254" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">Validation</text>
+    <text x="700" y="276" font-size="13" fill="#5a6b80" text-anchor="middle">llama.cpp + Gemma (local)</text>
+  </g>
+  <line x1="810" y1="250" x2="866" y2="250" stroke="#4a6fa5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="870" y="200" width="220" height="100" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+    <text x="980" y="238" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">Validation Result</text>
+    <text x="980" y="262" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">&amp; Evidence</text>
+    <text x="980" y="284" font-size="13" fill="#5a6b80" text-anchor="middle">검증 결과 · 근거 출력</text>
+  </g>
+
+  <text x="30" y="360" font-size="13" fill="#8a97a8">Closed network / on-premises only. No external LLM API. 폐쇄망 환경, 외부 API 미사용.</text>
+  <text x="30" y="384" font-size="13" fill="#8a97a8">Flow: DDL 입력 → RAG 검색(내부 기준·사례) → 경량 LLM 검증 → 검증 결과·근거 출력</text>
+</svg>
