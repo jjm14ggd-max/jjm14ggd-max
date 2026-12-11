@@ -6,7 +6,7 @@
   </defs>
   <rect width="1160" height="420" fill="#ffffff"/>
   <text x="30" y="40" font-size="22" font-weight="700" fill="#1f2a3a">RAG-based LLM Chatbot Prototype</text>
-  <text x="30" y="66" font-size="14" fill="#5a6b80">금융권 RAG 기반 LLM 챗봇 프로토타입 — 문서 근거 기반 질의응답</text>
+  <text x="30" y="66" font-size="14" fill="#5a6b80">금융 문서 기반 RAG PoC 참여 — 검색 조건·프롬프트·답변 비교</text>
 
   <g>
     <rect x="30" y="140" width="190" height="110" rx="8" fill="#ffffff" stroke="#4a6fa5" stroke-width="2"/>
@@ -18,9 +18,9 @@
 
   <g>
     <rect x="270" y="140" width="190" height="110" rx="8" fill="#ffffff" stroke="#4a6fa5" stroke-width="2"/>
-    <text x="365" y="178" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">Embedding &amp;</text>
-    <text x="365" y="200" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">FAISS Index</text>
-    <text x="365" y="224" font-size="13" fill="#5a6b80" text-anchor="middle">임베딩 · 인덱스</text>
+    <text x="365" y="178" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">PoC Comparison</text>
+    <text x="365" y="200" font-size="13" fill="#5a6b80" text-anchor="middle">검색 조건 · 프롬프트</text>
+    <text x="365" y="224" font-size="13" fill="#5a6b80" text-anchor="middle">답변 비교</text>
   </g>
   <line x1="460" y1="195" x2="506" y2="195" stroke="#4a6fa5" stroke-width="2" marker-end="url(#arrow)"/>
 
@@ -46,7 +46,7 @@
     <text x="1065" y="218" font-size="13" fill="#5a6b80" text-anchor="middle">답변 · 근거 표시</text>
   </g>
 
-  <text x="30" y="310" font-size="13" fill="#8a97a8">Answers are grounded in retrieved documents, not generated from the model alone.</text>
-  <text x="30" y="334" font-size="13" fill="#8a97a8">답변은 모델 단독 생성이 아니라 검색된 문서를 근거로 제시한다.</text>
-  <text x="30" y="384" font-size="13" fill="#8a97a8">Flow: 문서 수집 → 임베딩·FAISS 인덱스 → 질의 → RAG 검색 → LLM 답변·근거 표시</text>
+  <text x="30" y="310" font-size="13" fill="#8a97a8">Scope of participation: comparing search conditions, prompts, and answers. Direct search-engine implementation not confirmed.</text>
+  <text x="30" y="334" font-size="13" fill="#8a97a8">참여 범위: 검색 조건·프롬프트·답변 비교. 직접 검색 엔진 구현은 미확인.</text>
+  <text x="30" y="384" font-size="13" fill="#8a97a8">Flow: 문서 수집 → 검색 조건·프롬프트·답변 비교 → 질의 → RAG 검색 → LLM 답변·근거 표시</text>
 </svg>
