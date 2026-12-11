@@ -41,8 +41,20 @@ runbook before the alert ever fires.
 ![Exadata](https://img.shields.io/badge/Exadata-C74634?style=flat-square)
 ![GoldenGate](https://img.shields.io/badge/GoldenGate-7A1FA2?style=flat-square)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square)
 ![NetBox](https://img.shields.io/badge/NetBox-0066CC?style=flat-square)
+
+### 운영 중인 시스템·DB
+
+- **운영 DB:** Oracle, Tibero, PostgreSQL, MySQL, MSSQL. DB 관리 도구로 Orange를 사용합니다.
+- **운영 시스템:**
+  - ZFS — 스토리지 파일시스템
+  - Informatica — ETL·데이터 통합 플랫폼
+  - TDM — 테스트 데이터 관리
+  - SafeDB — 이니텍 DB암호화 솔루션 (DB 암호화 + 접근 제어)
+  - RemoteSQL — 엔코아 원격 DB관리 솔루션 (망분리 환경, 이기종 DB 동시 지원)
 
 그 외: `MySQL` `InnoDB` `AWS (RDS · Aurora · DMS)` `Kubernetes` `CloudNativePG` `Prometheus` `Grafana` `Alertmanager` `Terraform` `Bash` `AWR` `pgvector`
 
