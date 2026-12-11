@@ -8,6 +8,29 @@ runbook before the alert ever fires.
 
 ---
 
+## minidata_life — AI 부업, 숫자로 기록합니다
+
+AI side hustle, recorded in numbers. Time spent, money earned, money spent — settled every week. If it's 0 won, it's 0 won.
+
+쓴 시간·번 돈·쓴 돈, 매주 결산. 0원이면 0원입니다.
+
+### 지금 하고 있는 것
+- 결산 표 v1.0을 매일 1행씩 쌓습니다. (날짜 | 쓴 시간 | 번 돈 | 쓴 돈 | 순수익 | 비고)
+- AI 뉴스 1개를 골라, 점수·비용·출처까지 정리합니다. 벤치마크는 내 결과가 아닙니다.
+- 인스타그램: [@minidata_life](https://www.instagram.com/minidata_life)
+
+### 만든 것
+- 결산 표 템플릿 1장 — 빈 표 v1.0. Day 13 주간 결산에서 처음 채웁니다.
+- AI 뉴스 요약 — GitHub Copilot Fusion 정식 출시 + 코딩 에이전트 비용 비교 (2026-12-07 / 2026-12-04 기준), Claude Duet 대기자 해제 (2026-12-10)
+
+### 아직 없는 것
+- 7일치 누적 결산: 아직 없음. Day 13에 처음 만듭니다.
+- 실제 도구명 + 실제 월 가격: 아직 없음.
+- 실제 실패 경험의 금액·시간: 아직 없음.
+- 수익 모델: 아직 없음.
+
+---
+
 ## What I build
 
 | Project | What it is | Verified on real systems | CI |
