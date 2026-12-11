@@ -6,7 +6,7 @@
   </defs>
   <rect width="1120" height="420" fill="#ffffff"/>
   <text x="30" y="40" font-size="22" font-weight="700" fill="#1f2a3a">H-ERO — DDL Pre-Validation Platform</text>
-  <text x="30" y="66" font-size="14" fill="#5a6b80">DDL 사전 검증 플랫폼 — 로컬 경량 LLM + RAG 기반 사전 검증</text>
+  <text x="30" y="66" font-size="14" fill="#5a6b80">DDL 사전 검증 플랫폼 — 로컬 경량 LLM 질의 보조 기반 사전 검증</text>
 
   <!-- side input: internal standards -->
   <rect x="330" y="100" width="220" height="64" rx="8" fill="#eef3f8" stroke="#4a6fa5" stroke-width="1.5" stroke-dasharray="5 4"/>
@@ -25,9 +25,9 @@
 
   <g>
     <rect x="310" y="200" width="220" height="100" rx="8" fill="#ffffff" stroke="#4a6fa5" stroke-width="2"/>
-    <text x="420" y="238" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">RAG Retrieval</text>
-    <text x="420" y="262" font-size="13" fill="#5a6b80" text-anchor="middle">RAG 검색</text>
-    <text x="420" y="284" font-size="12" fill="#8a97a8" text-anchor="middle">기준 · 사례 검색</text>
+    <text x="420" y="238" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">Knowledge Context</text>
+    <text x="420" y="262" font-size="13" fill="#5a6b80" text-anchor="middle">운영 지식 컨텍스트</text>
+    <text x="420" y="284" font-size="12" fill="#8a97a8" text-anchor="middle">Markdown 기준 · 사례</text>
   </g>
   <line x1="530" y1="250" x2="586" y2="250" stroke="#4a6fa5" stroke-width="2" marker-end="url(#arrow)"/>
 
@@ -47,5 +47,5 @@
   </g>
 
   <text x="30" y="360" font-size="13" fill="#8a97a8">Closed network / on-premises only. No external LLM API. 폐쇄망 환경, 외부 API 미사용.</text>
-  <text x="30" y="384" font-size="13" fill="#8a97a8">Flow: DDL 입력 → RAG 검색(내부 기준·사례) → 경량 LLM 검증 → 검증 결과·근거 출력</text>
+  <text x="30" y="384" font-size="13" fill="#8a97a8">Flow: DDL 입력 → 운영 지식 컨텍스트(Markdown 기준·사례) → 경량 LLM 검증 → 검증 결과·근거 출력</text>
 </svg>
