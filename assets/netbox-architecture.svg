@@ -5,8 +5,8 @@
     </marker>
   </defs>
   <rect width="1120" height="420" fill="#ffffff"/>
-  <text x="30" y="40" font-size="22" font-weight="700" fill="#1f2a3a">Standalone NetBox — DCIM / IPAM &amp; Operations Dashboard</text>
-  <text x="30" y="66" font-size="14" fill="#5a6b80">NetBox 기반 DCIM/IPAM 통합 관리 시스템 및 운영 대시보드</text>
+  <text x="30" y="40" font-size="22" font-weight="700" fill="#1f2a3a">Standalone NetBox — DCIM / IPAM</text>
+  <text x="30" y="66" font-size="14" fill="#5a6b80">NetBox 기반 DCIM/IPAM 기준정보 구조화 — 대시보드·알림은 P04 모니터링·자동화</text>
 
   <g>
     <rect x="30" y="140" width="220" height="110" rx="8" fill="#ffffff" stroke="#4a6fa5" stroke-width="2"/>
@@ -18,9 +18,9 @@
 
   <g>
     <rect x="310" y="140" width="220" height="110" rx="8" fill="#ffffff" stroke="#4a6fa5" stroke-width="2"/>
-    <text x="420" y="178" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">Python Sync Script</text>
-    <text x="420" y="202" font-size="13" fill="#5a6b80" text-anchor="middle">Python 동기화 스크립트</text>
-    <text x="420" y="224" font-size="12" fill="#8a97a8" text-anchor="middle">현황 자동 반영</text>
+    <text x="420" y="178" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">Data Structuring</text>
+    <text x="420" y="202" font-size="13" fill="#5a6b80" text-anchor="middle">기준정보 구조화</text>
+    <text x="420" y="224" font-size="12" fill="#8a97a8" text-anchor="middle">공통 속성 정의 · 초기 데이터 구조화</text>
   </g>
   <line x1="530" y1="195" x2="586" y2="195" stroke="#4a6fa5" stroke-width="2" marker-end="url(#arrow)"/>
 
@@ -35,7 +35,7 @@
   <g>
     <rect x="870" y="140" width="220" height="110" rx="8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
     <text x="980" y="172" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">Operations Dashboard</text>
-    <text x="980" y="194" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">&amp; Alerts</text>
+    <text x="980" y="194" font-size="15" font-weight="700" fill="#1f2a3a" text-anchor="middle">&amp; Alerts (P04)</text>
     <text x="980" y="218" font-size="13" fill="#5a6b80" text-anchor="middle">운영 대시보드 · 알림</text>
   </g>
 
@@ -51,6 +51,6 @@
     <text x="1037" y="310" font-size="11" fill="#5a6b80" text-anchor="middle">용량 임계치 알림</text>
   </g>
 
-  <text x="30" y="360" font-size="13" fill="#8a97a8">Manual asset / IP management replaced by automated sync. 수작업 자산·IP 관리를 자동 동기화로 대체.</text>
-  <text x="30" y="384" font-size="13" fill="#8a97a8">Flow: 실장비·DB 현황 → Python 동기화 스크립트 → NetBox → 운영 대시보드·알림</text>
+  <text x="30" y="360" font-size="13" fill="#8a97a8">Distributed asset data structured as the basis for lookup and impact checks. 분산된 장비·자산 정보를 구조화해 조회 기준으로 마련.</text>
+  <text x="30" y="384" font-size="13" fill="#8a97a8">Flow: 실장비·DB 현황 → 기준정보 구조화 → NetBox → 운영 대시보드·알림 (P04 모니터링·자동화)</text>
 </svg>
