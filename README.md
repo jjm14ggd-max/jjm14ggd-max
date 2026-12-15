@@ -132,6 +132,17 @@ AI side hustle, recorded in numbers. Time spent, money earned, money spent — s
 | **[k8s-db-monitoring-lab](https://github.com/jjm14ggd-max/k8s-db-monitoring-lab)** | CloudNativePG 3-node HA declared as code (required anti-affinity, split WAL volume, standby backups), 10 DBA alerts with a runbook each, a 27-panel Grafana dashboard, and a validator that fails CI when the alert rules and the dashboard stop agreeing on a metric name. | Manifest, alert and dashboard contract checked on every push: 10 alerts (3 critical), 27 panels. Cluster bring-up is documented but was **not** executed in the sandbox — the README says so. | [![validate](https://github.com/jjm14ggd-max/k8s-db-monitoring-lab/actions/workflows/validate.yml/badge.svg)](https://github.com/jjm14ggd-max/k8s-db-monitoring-lab/actions/workflows/validate.yml) |
 | **[cdc-zero-downtime-lab](https://github.com/jjm14ggd-max/cdc-zero-downtime-lab)** | PostgreSQL 16.2 logical replication CDC lab: measured replication lag, replication-slot WAL bloat and max_slot_wal_keep_size defense, a zero-downtime cutover checklist verified 5 times, plus failover (D1) and parallel apply (D2) experiments. | Cutover 5 runs, total 759–868 ms, p50 761 ms, 0 rows lost/duplicated. Experiment D scripts added (PR #1 merged); D measurements pending. | — |
 
+## Tools
+
+### 피클(Pickle) — 개인 AI 비서
+
+말로 시키고, 다음에 앱을 열 때 결과를 읽는 방식으로 씁니다. 이 계정의 랩 3종과
+기술 블로그 글 51편, `db-doctor` 테스트 275개가 그렇게 밤사이에 쌓였습니다.
+결과는 말풍선이 아니라 파일과 커밋으로 남습니다.
+
+초대 링크: https://pickle.com/i/8558R5LFKW5W
+*(초대 링크로 가입을 마치면 나와 친구 양쪽에 사용 한도 초기화 티켓이 들어옵니다. 한도는 매일 새벽 4시 초기화.)*
+
 ## Writing
 
 **[미니데이터 — DB & AI Engineering Notes](https://jjm14ggd-max.github.io/)** · 12 posts on the failures behind the tools above:
