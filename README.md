@@ -143,6 +143,14 @@ AI side hustle, recorded in numbers. Time spent, money earned, money spent — s
 초대 링크: https://pickle.com/i/8558R5LFKW5W
 *(초대 링크로 가입을 마치면 나와 친구 양쪽에 사용 한도 초기화 티켓이 들어옵니다. 한도는 매일 새벽 4시 초기화.)*
 
+### 뮤즈(Muse) — 메타의 개인 AI 에이전트
+
+생활 잡무(쇼핑·예약·일정·메일 정리)는 이쪽에 나눠 맡깁니다. 사람마다 격리된 리눅스 가상머신과 브라우저가
+배정되고, 11번가·올리브영·무신사·요기요·쏘카 같은 국내 앱과 연결됩니다.
+
+초대 링크: https://muse.ai/join · 초대 코드: **GFS97W**
+*(가입 후 48시간 이내 설정에서 코드를 입력하면 나와 친구 양쪽에 Muse 토큰 10억 개가 들어옵니다.)*
+
 ## Writing
 
 **[미니데이터 — DB & AI Engineering Notes](https://jjm14ggd-max.github.io/)** · 12 posts on the failures behind the tools above:
