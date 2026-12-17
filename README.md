@@ -159,7 +159,9 @@ AI side hustle, recorded in numbers. Time spent, money earned, money spent — s
 국내 예약·쇼핑·일정처럼 네이버 서비스에 붙은 일은 버드에 나눠 맡깁니다.
 링크로 들어가면 대기 없이 시작합니다(만 19세 이상, 본인인증된 네이버 계정).
 
-초대 링크(1회용): https://bird.naver.com/invite/BIRD-N3SNJBWG
+초대 링크(1회용, 새 링크): https://bird.naver.com/invite/BIRD-H2P3R764
+
+초대 링크(1회용, 이전 링크): https://bird.naver.com/invite/BIRD-N3SNJBWG
 *(이 링크로 가입이 완료되면 저도 이용량 초기화 혜택을 받습니다. 대가성 고지입니다.)*
 
 ## Writing
