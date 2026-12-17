@@ -154,9 +154,19 @@ AI side hustle, recorded in numbers. Time spent, money earned, money spent — s
 무엇을 맡기면 끝나고 어디서 내가 눌러야 하는지(쿠팡·캐치테이블 차단, 네이버 로그인 단계, 코레일 조회까지만, 결제·발송은 승인) 정리한 글:
 [Muse로 일상·부업 자동화 시작하기](https://jjm14ggd-max.github.io/posts/2026-12-17-muse-daily-sidework-automation/)
 
+### 버드(Bird) — 네이버의 개인형 AI 에이전트
+
+국내 예약·쇼핑·일정처럼 네이버 서비스에 붙은 일은 버드에 나눠 맡깁니다.
+링크로 들어가면 대기 없이 시작합니다(만 19세 이상, 본인인증된 네이버 계정).
+
+초대 링크(1회용): https://bird.naver.com/invite/BIRD-N3SNJBWG
+*(이 링크로 가입이 완료되면 저도 이용량 초기화 혜택을 받습니다. 대가성 고지입니다.)*
+
 ## Writing
 
-**[미니데이터 — DB & AI Engineering Notes](https://jjm14ggd-max.github.io/)** · 12 posts on the failures behind the tools above:
+**[미니데이터 — DB & AI Engineering Notes](https://jjm14ggd-max.github.io/)** · 61 posts on the failures behind the tools above:
+
+- [AI 비서에게 부업을 맡긴 12일 — 돌아온 것, 내가 누른 것, 못 하는 것](https://jjm14ggd-max.github.io/posts/2026-12-18-pickle-sidework-12days/)
 
 - [db-doctor: a read-only health check you can run during an incident](https://jjm14ggd-max.github.io/posts/2026-12-11-db-doctor-cli/)
 - [PostgreSQL failover RTO, measured 23 times](https://jjm14ggd-max.github.io/posts/2026-12-11-pg-failover-rto/)
