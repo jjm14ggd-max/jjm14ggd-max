@@ -137,7 +137,7 @@ AI side hustle, recorded in numbers. Time spent, money earned, money spent — s
 ### 피클(Pickle) — 개인 AI 비서
 
 말로 시키고, 다음에 앱을 열 때 결과를 읽는 방식으로 씁니다. 이 계정의 랩 3종과
-기술 블로그 글 51편, `db-doctor` 테스트 275개가 그렇게 밤사이에 쌓였습니다.
+기술 블로그 글 59편, `db-doctor` 테스트 275개가 그렇게 밤사이에 쌓였습니다.
 결과는 말풍선이 아니라 파일과 커밋으로 남습니다.
 
 초대 링크: https://pickle.com/i/8558R5LFKW5W
@@ -150,6 +150,9 @@ AI side hustle, recorded in numbers. Time spent, money earned, money spent — s
 
 초대 링크: https://muse.ai/join · 초대 코드: **GFS97W**
 *(가입 후 48시간 이내 설정에서 코드를 입력하면 나와 친구 양쪽에 Muse 토큰 10억 개가 들어옵니다.)*
+
+무엇을 맡기면 끝나고 어디서 내가 눌러야 하는지(쿠팡·캐치테이블 차단, 네이버 로그인 단계, 코레일 조회까지만, 결제·발송은 승인) 정리한 글:
+[Muse로 일상·부업 자동화 시작하기](https://jjm14ggd-max.github.io/posts/2026-12-17-muse-daily-sidework-automation/)
 
 ## Writing
 
